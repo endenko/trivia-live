@@ -1,0 +1,13 @@
+{
+  "name": "trivia-live",
+  "version": "1.0.0",
+  "description": "TriviaLive — quiz live-style (4 topics, 8 questions, 0-deps vanilla JS)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "author": "user",
+  "license": "MIT",
+  "keywords": ["trivia", "quiz", "learning", "vanilla"]
+}

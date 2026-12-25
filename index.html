@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="TriviaLive — trắc nghiệm tổng hợp theo chủ đề: khoa học, địa lý, lịch sử, văn hoá. 0-deps vanilla JS.">
+<title>TriviaLive — Trắc nghiệm tổng hợp</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark">🧠</div>
+    <div class="brand-text">
+      <div class="brand-name">TriviaLive <span class="badge-ver">v1.0</span></div>
+      <div class="tagline">Trắc nghiệm theo chủ đề — thử trí nhớ của bạn</div>
+    </div>
+  </div>
+  <div class="actions">
+    <div class="chip" id="chipOverall">🏆 Kỷ lục: —%</div>
+  </div>
+</header>
+
+<!-- topic screen -->
+<section id="screenTopic" class="screen" aria-label="Chọn chủ đề">
+  <div class="topic-grid" id="topicGrid"></div>
+  <div class="topic-announce">Mỗi lượt chơi 8 câu · chọn chủ đề để bắt đầu</div>
+</section>
+
+<!-- quiz screen -->
+<section id="screenQuiz" class="screen hidden" aria-label="Quiz">
+  <div class="quiz-head">
+    <button class="btn btn-ghost" id="btnBack">← Chủ đề</button>
+    <div class="quiz-topic-tag" id="quizTopicTag">—</div>
+    <div class="quiz-progress" id="quizProgress">1 / 8</div>
+  </div>
+  <div class="quiz-bar"><div class="quiz-bar-fill" id="quizBarFill" style="width:12%"></div></div>
+  <div class="quiz-card">
+    <div class="quiz-topic-label" id="quizTopicLabel">—</div>
+    <h2 class="quiz-q" id="quizQ">—</h2>
+    <div class="quiz-choices" id="quizChoices"></div>
+  </div>
+</section>
+
+<!-- result screen -->
+<section id="screenResult" class="screen hidden" aria-label="Kết quả">
+  <div class="result-card">
+    <div class="result-emoji" id="resultEmoji">🎉</div>
+    <div class="result-kicker" id="resultKicker">Kết quả</div>
+    <div class="result-big" id="resultScore">—</div>
+    <div class="result-sub" id="resultSub">—</div>
+    <div class="result-stats" id="resultStats"></div>
+    <div class="result-actions">
+      <button class="btn btn-primary" id="btnRetry">🔄 Chơi lại</button>
+      <button class="btn btn-ghost" id="btnTopics">← Đổi chủ đề</button>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  TriviaLive v1.0 · lưu localStorage · phím <span class="kbd">1–4</span> chọn câu · <span class="kbd">Esc</span> thoát
+</footer>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
